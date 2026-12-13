@@ -1,11 +1,11 @@
 <!-- ============================================================
      GHOST IN THE SHELL // neural // Public Security Section 9
-     "Net Division" profile — cyberbrain online // jacked into Opus 4.8
+     "Net Division" profile — cyberbrain online // jacked into Opus 5.5
      AI-native engineer // Tachikoma conductor
      ============================================================ -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=26&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=820&lines=ghost%2F%2F+neural+%E2%9D%AF+conducting+the+swarm...;AI-native+engineer+%7C+agent+conductor;Intent+goes+in.+Shipped+software+comes+out.;Opus+4.8+in+ultracode+%E2%80%94+the+Tachikomas+are+online." alt="boot sequence" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=26&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=820&lines=ghost%2F%2F+neural+%E2%9D%AF+conducting+the+swarm...;AI-native+engineer+%7C+agent+conductor;Intent+goes+in.+Shipped+software+comes+out.;Opus+5.5+in+ultracode+%E2%80%94+the+Tachikomas+are+online." alt="boot sequence" />
 </p>
 
 > *"I am a living, thinking entity that was created in the sea of information."*
@@ -25,7 +25,7 @@
 
 ## 🧠 `ghost.dump()`
 
-Operating out of **Public Security Section 9 — Net Division**. I don't write every line by hand anymore — I **conduct**. I jack my ghost into **Claude Opus 4.8** as a cyberbrain and run **fleets of Claude Code agents in `ultracode`** — my own squad of **Tachikomas** working in parallel — turning intent into shipped, production full-stack software: tools, web apps, games, ML. Human at the helm, swarm on the keys.
+Operating out of **Public Security Section 9 — Net Division**. I don't write every line by hand anymore — I **conduct**. I jack my ghost into **Claude Opus 5.5** as a cyberbrain and run **fleets of Claude Code agents in `ultracode`** — my own squad of **Tachikomas** working in parallel — turning intent into shipped, production full-stack software: tools, web apps, games, ML. Human at the helm, swarm on the keys.
 
 ```python
 class Ghost:
@@ -33,7 +33,7 @@ class Ghost:
         self.handle     = "neural"
         self.section    = 9                          # Public Security, Net Division
         self.shell      = "AI-native engineer / agent conductor"
-        self.cyberbrain = "Claude Opus 4.8"          # the link I dive through
+        self.cyberbrain = "Claude Opus 5.5"          # the link I dive through
         self.mode       = "ultracode"                # multi-agent, in parallel
         self.tachikomas = [                          # the squad I conduct
             "spec & plan",  "build & ship",  "test & harden",
@@ -66,7 +66,7 @@ me.whisper()
 **The Link — primary armament**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude Opus 4.8](https://img.shields.io/badge/Claude_Opus_4.8-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Opus 5.5](https://img.shields.io/badge/Claude_Opus_5.5-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![ultracode](https://img.shields.io/badge/ultracode_·_multi--agent-00E5FF?style=for-the-badge&logo=anthropic&logoColor=0b0f1a)
 ![MCP](https://img.shields.io/badge/MCP_servers-0b0f1a?style=for-the-badge&logo=anthropic&logoColor=00e5ff)
 ![Agent Orchestration](https://img.shields.io/badge/Agent_Orchestration-0b0f1a?style=for-the-badge&logo=anthropic&logoColor=00e5ff)
@@ -99,7 +99,7 @@ me.whisper()
 
 | Operation | Briefing | Conducted with | Dive |
 |:--|:--|:--|:--:|
-| [**🌊 Celda Revival — rice-to-soh**](https://github.com/Ericdataplus/rice-to-soh) | Resurrected **Djipi's legendary cel-shaded Wind Waker "Celda"** texture pack into a **native Ship of Harkinian `.o2r` mod** — a real, public, shipped converter that turns Rice-format N64 HD packs into modern SoH dungeons (normal + Master Quest). | `Claude Code · Opus 4.8` `Python` `reverse-eng` | — |
+| [**🌊 Celda Revival — rice-to-soh**](https://github.com/Ericdataplus/rice-to-soh) | Resurrected **Djipi's legendary cel-shaded Wind Waker "Celda"** texture pack into a **native Ship of Harkinian `.o2r` mod** — a real, public, shipped converter that turns Rice-format N64 HD packs into modern SoH dungeons (normal + Master Quest). | `Claude Code · Opus 5.5` `Python` `reverse-eng` | — |
 
 ### 🐙 Think-Tank Division — builds, sites & worlds  ·  *the Tachikomas at work*
 
@@ -143,7 +143,7 @@ me.whisper()
 
 ## 🕸️ Currently Jacked Into
 
-- 🐙 **Directing agent fleets** — Claude Opus 4.8 in `ultracode`, swarms diving in parallel — *raising my own Tachikomas*
+- 🐙 **Directing agent fleets** — Claude Opus 5.5 in `ultracode`, swarms diving in parallel — *raising my own Tachikomas*
 - 🔌 **Building MCP servers** — wiring tools, memory, and context into the swarm
 - 🏠 **Local-first AI** — pipelines and models that run on my own iron, no cloud leash
 - 🏛️ **Ancient-world × AI** — Homer, classics, and immersive readers brought to life
