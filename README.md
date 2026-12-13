@@ -11,6 +11,16 @@
 > *"I am a living, thinking entity that was created in the sea of information."*
 > — Project 2501 // **The Puppet Master**
 
+
+<p align="center">
+  <a href="https://ericwheeler.pages.dev/"><img src="https://img.shields.io/badge/Portfolio_·_Hire_me-ericwheeler.pages.dev-00E5FF?style=for-the-badge&labelColor=0b0f1a" alt="Portfolio: ericwheeler.pages.dev" /></a>
+</p>
+
+<p align="center">
+  <b>Available for freelance work:</b> web apps & MVPs · AI features · automation & data pipelines · Cloudflare edge fixes.<br/>
+  87 sites shipped · 90K+ Bing Copilot citations · $13K+ in orders driven by sites I built. <a href="https://ericwheeler.pages.dev/">See the case studies →</a>
+</p>
+
 ---
 
 ## 🧠 `ghost.dump()`
